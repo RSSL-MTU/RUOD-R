@@ -46,6 +46,21 @@ This repository provides annotations only; **it does not include the RUOD images
 
 If you want to modify the annotations, for example after changing image resolution, or filtering images by bounding-box counts, you can use the [annotation utilities](https://github.com/Ali-Awad/Annotations-Toolkit) in this repository.
 
+## License
+
+Copyright (c) 2026 The RUOD-R authors.
+
+The RUOD-R annotations in `Annotations/RUOD-R/` and `Annotations/Filtered RUOD-R/` are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full text.
+
+This license does **not** cover:
+
+- the RUOD images, including any shown in `Figures/`
+- the original RUOD annotations in `Annotations/RUOD annotations/`, which are included for reference only
+
+These come from the original [RUOD dataset](https://github.com/xiaoDetection/RUOD) and remain subject to the rights of their respective owners.
+
+If you use or redistribute RUOD-R, please credit it by citing the RUOD-R paper, and also cite the original RUOD paper. See [Citation](#citation).
+
 ## Citation
 
 If you use RUOD-R, please cite this paper:
